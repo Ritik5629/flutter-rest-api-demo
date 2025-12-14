@@ -1,16 +1,50 @@
 # flutter_rest_api
 
-A new Flutter project.
+A simple Flutter application that fetches user data from a public REST API and displays it in a list.
 
-## Getting Started
+# Getting Started
 
-This project is a starting point for a Flutter application.
+This project is created to practice REST API calls and JSON data handling in Flutter.  
+The app fetches user details from an online API and shows user name, email, and index number.
 
-A few resources to get you started if this is your first Flutter project:
+# API Used
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Random User API  
+https://randomuser.me/
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# Features
+
+- Fetch data from REST API  
+- Parse JSON response  
+- Display users in a list  
+- Simple and clean UI  
+
+# Technologies Used
+
+Flutter  
+Dart  
+HTTP package  
+
+# How to Run
+
+flutter pub get  
+flutter run  
+
+# Learning Purpose
+
+This project is made for learning and practice to understand REST API integration in Flutter.
+
+# Resources
+
+Lab: Write your first Flutter app  
+https://docs.flutter.dev/get-started/codelab  
+
+Cookbook: Useful Flutter samples  
+https://docs.flutter.dev/cookbook  
+
+Flutter Documentation  
+https://docs.flutter.dev/
+
+# Author
+
+Ritik Rana
